@@ -232,15 +232,15 @@ const PROJECTS = [
   {
     id: "web",
     n: "07",
-    t: "Internal Web Applications Program",
+    t: "Internal Web Applications Development",
     c: "Systems Engineering",
     type: "Professional · team leadership",
     tools: ["Team supervision", "Web applications"],
     desc: "Supervising systems engineers building internal web applications that reduce cost and improve quality and efficiency.",
-    problem: P,
+    problem: "Numerous manual processes, amounting to millions of material and labor costs.",
     method:
-      "Lead a team of systems engineers developing internal applications.",
-    result: P + " (not yet documented).",
+      "Lead a team of systems engineers developing internal web applications.",
+    result: "Processes were automated to increase efficiency and material cost were reduced significantly.",
     overview:
       "Role: Systems Engineering Supervisor (Sep 2026 – present). Team supervision.",
     objectives: ["Reduce cost", "Improve quality and efficiency"],
@@ -256,9 +256,9 @@ const PROJECTS = [
     type: "Internship",
     tools: ["Inventory tracking", "Asset management"],
     desc: "Internship supporting inventory tracking and asset management (2021).",
-    problem: "",
+    problem: "NA",
     method: "Supported inventory tracking and asset management.",
-    result: P,
+    result: "Learned inventory management and resource allocation.",
     overview:
       "Role: Inventory Management Intern, Batangas State University (Jun – Dec 2021).",
     objectives: [P],
@@ -269,11 +269,11 @@ const PROJECTS = [
 ];
 const TOOLS = [
   ["Python", "Data analytics. Training: Computing in Python (DAP, 2023)."],
-  ["Microsoft Excel", "Listed among my data analytics tools."],
-  ["Tableau", "Listed among my data analytics tools."],
+  ["Microsoft Excel", "Data analysis and visualization."],
+  ["Tableau", "Data analysis and visualization."],
   ["MS Office Apps", "Documentation and reporting."],
   ["Google Workspace Apps", "Collaboration and reporting."],
-  ["AI Utilization", "Listed in my resume as a core skill."],
+  ["AI Utilization", "Core skill for innovation."],
 ];
 const METHODS = [
   "Lean Six Sigma",
@@ -777,7 +777,7 @@ const so = new IntersectionObserver(
     }),
   { rootMargin: "-45% 0px -50% 0px" },
 );
-["about", "network", "projects", "lab", "tools", "record"].forEach((i) =>
+["about", "network", "projects", "method", "tools", "record", "contact"].forEach((i) =>
   so.observe(document.getElementById(i)),
 );
 $("#burger").onclick = (e) => {
