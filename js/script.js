@@ -169,8 +169,7 @@ const PROJECTS = [
     problem:
       "Balance low inventory cost against the risk of lacking spare parts.",
     method: "Improved spare-parts inventory efficiency and monitoring.",
-    result:
-      "Low inventory cost and 0 downtime due to lacking  spare parts.",
+    result: "Low inventory cost and 0 downtime due to lacking  spare parts.",
     overview: "Role: Equipment Engineering Supervisor.",
     objectives: ["Minimize spare-part inventory cost", "Avoid part shortages"],
     analysis: P,
@@ -188,7 +187,8 @@ const PROJECTS = [
     problem: "Defect analysis needed a consistent, documented path.",
     method:
       "Developed the Defect Failure Analysis flow as Process Engineering Staff.",
-    result: "Standardized way of root cause analysis, problem solving, and countermeasure documentation.",
+    result:
+      "Standardized way of root cause analysis, problem solving, and countermeasure documentation.",
     overview: "Role: Process Engineering Staff (Feb 2023 – Mar 2025).",
     objectives: ["Standardize defect failure analysis"],
     analysis: P,
@@ -205,7 +205,8 @@ const PROJECTS = [
     desc: "Facilitated FMEA and NPRA for mass production and new product preparation.",
     problem: "New and running products needed structured risk review.",
     method: "Facilitated FMEA and NPRA sessions with cross-functional teams.",
-    result: "Review and documentation of failure modes and risk analysis of 100% of mass production and event stage products.",
+    result:
+      "Review and documentation of failure modes and risk analysis of 100% of mass production and event stage products.",
     overview: "Role: Process Engineering Staff.",
     objectives: ["Identify process risks before and during production"],
     analysis: P,
@@ -222,7 +223,8 @@ const PROJECTS = [
     desc: "Quality and improvement initiatives with cross-functional teams; Green Belt certified (2024).",
     problem: "No systematic way of process improvement.",
     method: "Joined Lean Six Sigma, Kaizen and quality initiatives.",
-    result: "Followed a DMAIC structure of process improvement and lean manufacturing.",
+    result:
+      "Followed a DMAIC structure of process improvement and lean manufacturing.",
     overview: "Role: Process Engineering Staff.",
     objectives: ["Improve quality and efficiency"],
     analysis: P,
@@ -237,10 +239,12 @@ const PROJECTS = [
     type: "Professional · team leadership",
     tools: ["Team supervision", "Web applications"],
     desc: "Supervising systems engineers building internal web applications that reduce cost and improve quality and efficiency.",
-    problem: "Numerous manual processes, amounting to millions of material and labor costs.",
+    problem:
+      "Numerous manual processes, amounting to millions of material and labor costs.",
     method:
       "Lead a team of systems engineers developing internal web applications.",
-    result: "Processes were automated to increase efficiency and material cost were reduced significantly.",
+    result:
+      "Processes were automated to increase efficiency and material cost were reduced significantly.",
     overview:
       "Role: Systems Engineering Supervisor (Sep 2026 – present). Team supervision.",
     objectives: ["Reduce cost", "Improve quality and efficiency"],
@@ -396,7 +400,7 @@ $("#filters").innerHTML = ["All", ...CATS]
   .join("");
 $("#projectGrid").innerHTML = PROJECTS.map(
   (p) =>
-/*    `<article class="card reveal" data-c="${p.c}"><div class="thumb">${thumb(p)}<em>DWG-${p.n}</em></div><span class="mono" style="color:var(--turq)">${p.c.toUpperCase()} · ${p.type.toUpperCase()}</span><h3>${p.t}</h3><p>${esc(p.desc)}</p><h4>PROBLEM</h4><p>${ph(p.problem)}</p><h4>METHOD</h4><p>${esc(p.method)}</p><h4>RESULT</h4><p>${ph(p.result)}</p><div class="tags">${p.tools.map((t) => `<span>${t}</span>`).join("")}</div><button class="btn" data-id="${p.id}">View Case Study</button></article>`,
+    /*    `<article class="card reveal" data-c="${p.c}"><div class="thumb">${thumb(p)}<em>DWG-${p.n}</em></div><span class="mono" style="color:var(--turq)">${p.c.toUpperCase()} · ${p.type.toUpperCase()}</span><h3>${p.t}</h3><p>${esc(p.desc)}</p><h4>PROBLEM</h4><p>${ph(p.problem)}</p><h4>METHOD</h4><p>${esc(p.method)}</p><h4>RESULT</h4><p>${ph(p.result)}</p><div class="tags">${p.tools.map((t) => `<span>${t}</span>`).join("")}</div><button class="btn" data-id="${p.id}">View Case Study</button></article>`,
 ).join("");*/
     `<article class="card reveal" data-c="${p.c}"><div class="thumb">${thumb(p)}<em>DWG-${p.n}</em></div><span class="mono" style="color:var(--turq)">${p.c.toUpperCase()} · ${p.type.toUpperCase()}</span><h3>${p.t}</h3><p>${esc(p.desc)}</p><h4>PROBLEM</h4><p>${ph(p.problem)}</p><h4>METHOD</h4><p>${esc(p.method)}</p><h4>RESULT</h4><p>${ph(p.result)}</p><div class="tags">${p.tools.map((t) => `<span>${t}</span>`).join("")}</div><button class="btn" data-id="${p.id}"></button></article>`,
 ).join("");
@@ -436,7 +440,7 @@ $("#train").innerHTML = Object.entries(TRAIN)
 const modal = $("#modal");
 let lastFocus;
 const vizMTTR = () =>
-  `<svg viewBox="0 0 420 200" role="img" aria-label="MTTR indexed Jan 100 to Dec 31"><path d="M50 20V170H390M50 70H390" stroke="#A8BBC5" stroke-width=".6" fill="none"/><path d="M80 50L350 140" stroke="#00E5FF" stroke-width="3" fill="none"/><circle cx="80" cy="50" r="6" fill="#061522" stroke="#00E5FF" stroke-width="2"/><circle cx="350" cy="140" r="6" fill="#061522" stroke="#00FFD1" stroke-width="2"/><g font-family="monospace" font-size="11" fill="#EAF4F7"><text x="64" y="38">JAN = 100</text><text x="296" y="165" fill="#00FFD1">DEC ≈ 31</text><text x="150" y="190" fill="#A8BBC5">Indexed from the documented 69% reduction</text></g></svg>`;
+  `<svg viewBox="0 0 420 200" role="img" aria-label="MTTR indexed Jan 100\ to Dec 31"><path d="M50 20V170H390M50 70H390" stroke="#A8BBC5" stroke-width=".6" fill="none"/><path d="M80 50L350 140" stroke="#00E5FF" stroke-width="3" fill="none"/><circle cx="80" cy="50" r="6" fill="#061522" stroke="#00E5FF" stroke-width="2"/><circle cx="350" cy="140" r="6" fill="#061522" stroke="#00FFD1" stroke-width="2"/><g font-family="monospace" font-size="11" fill="#EAF4F7"><text x="64" y="38">JAN = 100</text><text x="296" y="165" fill="#00FFD1">DEC ≈ 31</text><text x="150" y="190" fill="#A8BBC5">Indexed from the documented 69% reduction</text></g></svg>`;
 const vizTiles = () =>
   `<div class="tiles"><div><b>MTTR</b>Mean time to repair: repair time ÷ failures.</div><div><b>MTBF</b>Mean time between failures: uptime ÷ failures.</div><div><b>JPH</b>Jobs per hour: output rate.</div><div><b>Quality</b>Quality performance tracked on the dashboard.</div></div>`;
 function openCase(id) {
@@ -777,9 +781,15 @@ const so = new IntersectionObserver(
     }),
   { rootMargin: "-45% 0px -50% 0px" },
 );
-["about", "network", "projects", "method", "tools", "record", "contact"].forEach((i) =>
-  so.observe(document.getElementById(i)),
-);
+[
+  "about",
+  "network",
+  "projects",
+  "method",
+  "tools",
+  "record",
+  "contact",
+].forEach((i) => so.observe(document.getElementById(i)));
 $("#burger").onclick = (e) => {
   const o = $("#menu").classList.toggle("open");
   e.currentTarget.setAttribute("aria-expanded", o);
